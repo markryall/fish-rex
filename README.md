@@ -9,7 +9,7 @@ up when you need them.
 fisher install markryall/fish-rex
 ```
 
-Needs `rex` and `jq`; `rex-tab-pick` also needs `fzf`.
+Needs `rex` and `jq`; `rex-tab-pick` and `rex-proc-pick` also need `fzf`.
 
 ## The workflow
 
@@ -96,6 +96,13 @@ rex-tab-pick           # fzf over every tab, showing session, tab label and titl
 rex-tab-pick api       # starts the search at "api", and goes straight there if only one tab matches
 ```
 
+Show or hide one of this session's processes without remembering its name:
+
+```fish
+rex-proc-pick          # fzf over every hidden block and every tab with a single pane, then toggles it
+rex-proc-pick side     # starts the search at "side", and toggles straight away if only one matches
+```
+
 ## Functions
 
 | Function | What it does |
@@ -109,6 +116,7 @@ rex-tab-pick api       # starts the search at "api", and goes straight there if 
 | `rex-procs-down` | Stops them, then closes their blocks |
 | `rex-block-toggle [NAME]` | Hides a block, or shows a hidden one as a popup; no NAME lists them |
 | `rex-tab-pick [QUERY]` | Picks a tab in any session with fzf and shows it |
+| `rex-proc-pick [QUERY]` | Picks a block `rex-block-toggle` can toggle with fzf and toggles it |
 
 ## Configuration
 
@@ -143,6 +151,7 @@ abbr --add senv rex-session-env
 abbr --add senv-run rex-session-env-run
 abbr --add rt rex-block-toggle
 abbr --add rex-tab rex-tab-pick
+abbr --add rp rex-proc-pick
 abbr --add rex-stop rex-procs-stop
 abbr --add rex-down rex-procs-down
 ```
