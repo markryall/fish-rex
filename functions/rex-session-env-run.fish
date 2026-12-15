@@ -1,5 +1,5 @@
 function rex-session-env-run --description 'run a command and keep every exported var it changes in the rex session env, like loading env before starting a tmux server'
-    if not set -q REX_SESSION
+    if not _rex_session
         echo 'rex-session-env-run: not in a rex terminal' >&2
         return 1
     end

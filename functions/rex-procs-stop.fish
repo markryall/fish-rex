@@ -1,5 +1,5 @@
 function rex-procs-stop --description 'ctrl+c each process rex-procs-up started, hidden or not, and wait for its shell: rex-procs-stop'
-    if not set -q REX_SESSION
+    if not _rex_session
         echo 'rex-procs-stop: not in a rex terminal' >&2
         return 1
     end

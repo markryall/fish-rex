@@ -11,6 +11,9 @@ fisher install markryall/fish-rex
 
 Needs `rex` and `jq`; `rex-tab-pick` and `rex-proc-pick` also need `fzf`.
 
+Rex 1.0 gives a pane only `REX_BLOCK`. The functions look up the session from it
+the first time one needs it, and export it as `REX_SESSION` for that shell.
+
 ## The workflow
 
 A session per project. Open a Rex session for the project and name it:

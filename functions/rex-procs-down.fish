@@ -1,5 +1,5 @@
 function rex-procs-down --description 'stop each process rex-procs-up started, then close its block, hidden or not: rex-procs-down'
-    if not set -q REX_SESSION
+    if not _rex_session
         echo 'rex-procs-down: not in a rex terminal' >&2
         return 1
     end

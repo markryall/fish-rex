@@ -1,5 +1,5 @@
 function rex-proc-pick --description 'pick a hidden or shown block with fzf and toggle it, like rex-block-toggle NAME: rex-proc-pick [QUERY]'
-    if not set -q REX_SESSION; or not set -q REX_BLOCK
+    if not _rex_session
         echo 'rex-proc-pick: not in a rex terminal' >&2
         return 1
     end

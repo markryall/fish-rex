@@ -1,5 +1,5 @@
 function rex-session-env --description 'rex session env, like tmux set-environment: rex-session-env NAME=VALUE or NAME to keep, -e NAME to drop, none to list'
-    if not set -q REX_SESSION
+    if not _rex_session
         echo 'rex-session-env: not in a rex terminal' >&2
         return 1
     end

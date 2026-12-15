@@ -1,5 +1,5 @@
 function rex-block-toggle --description 'hide a rex block (it keeps running, out of every tab) or show it again as a popup over this tab: rex-block-toggle NAME'
-    if not set -q REX_SESSION; or not set -q REX_BLOCK
+    if not _rex_session; or not set -q REX_BLOCK
         echo 'rex-block-toggle: not in a rex terminal' >&2
         return 1
     end

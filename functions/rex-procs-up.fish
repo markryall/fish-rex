@@ -1,5 +1,5 @@
 function rex-procs-up --description 'start each process in .dev_procs in a hidden rex block of this session, like tmux-up; rex-block-toggle NAME shows one: rex-procs-up'
-    if not set -q REX_SESSION
+    if not _rex_session
         echo 'rex-procs-up: not in a rex terminal' >&2
         return 1
     end
